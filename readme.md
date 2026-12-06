@@ -1799,3 +1799,11 @@ echo $faker->VAT; //23456789
 ## License
 
 Faker is released under the MIT License. See the bundled LICENSE file for details.
+
+
+---
+
+## 保存价值与利用方案（元枢体系收编备注）
+
+- **保存价值**：26.6k★ 的假数据生成鼻祖，作者 fzaninotto 已弃坑（2024-03 后无提交）；姓名、地址、邮箱、文本等几十类生成器，是测试数据语料的经典实现。
+- **利用方案**：源码已落位适配器（PHP 8.3 冒烟通过，含同种子可复现校验），供测试线生成结构化假数据；与 naughty-strings 恶意语料互补，一正一邪覆盖输入测试。
